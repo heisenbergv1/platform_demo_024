@@ -1,0 +1,24 @@
+﻿@model IEnumerable<PlatformDemo.Web.Models.ServicePlanListViewModel>
+
+<h2>Service Plans</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Service Plan ID</th>
+            <th>Date of Purchase</th>
+            <th>Number of Timesheets</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var sp in Model)
+        {
+            <tr>
+                <td>@sp.ServicePlanId</td>
+                <td>@sp.DateOfPurchase.ToShortDateString()</td>
+                <td>@sp.TimesheetCount</td>
+                <td>@sp.TimesheetIndicator</td>
+            </tr>
+        }
+    </tbody>
+</table>

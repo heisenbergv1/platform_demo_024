@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PlatformDemo.Data/PlatformDemo.Data.csproj">
+    <Build Solution="Debug|*" Project="false" />
+  </Project>
+  <Project Path="PlatformDemo.Web/PlatformDemo.Web.csproj" />
+</Solution>
